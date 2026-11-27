@@ -77,7 +77,7 @@ The RDS MySQL version supported is 5.7. Driver parity is tested using `github.co
 
 ### PostgreSQL
 
-The RDS Postgres version supported is 13.12. Driver parity is tested using `github.com/jackc/pgx/v4`.
+The RDS Postgres version supported is 13.12. Driver parity is tested using `github.com/jackc/pgx/v5`.
 
 | Feature          | Limitation                                                                                                                              |
 | :--------------- | :-------------------------------------------------------------------------------------------------------------------------------------- |

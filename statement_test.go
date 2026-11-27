@@ -3,9 +3,9 @@ package rds_test
 import (
 	"context"
 	"database/sql/driver"
-	"github.com/golang/mock/gomock"
 	"github.com/krotscheck/go-rds-driver"
 	. "github.com/smartystreets/goconvey/convey"
+	"go.uber.org/mock/gomock"
 	"testing"
 )
 
