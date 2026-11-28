@@ -66,5 +66,5 @@ checks: test vet lint gocritic sec vulncheck
 
 .PHONY: update
 update:
-	go get -t -u ./...
-	go mod tidy -compat=1.25
+	go get -t -u ./... tool
+	go mod tidy
